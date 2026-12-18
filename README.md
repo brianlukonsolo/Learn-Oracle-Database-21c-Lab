@@ -1,3 +1,9 @@
+<p align="center"><img src="docs/site/logo.svg" width="90" alt="Oracle Listener ↔ Database Lab project mark"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/Learn-Oracle-Database-21c-Lab/">Open the live project page →</a></strong></p>
+
+<p align="center"><img src="docs/site/preview.gif" width="800" alt="Recorded browser companion preview for Oracle Listener ↔ Database Lab; no backend execution is implied"></p>
+
 # 🛰️ Oracle Listener ↔ Database Lab 🗄️
 
 A fully‑containerised playground that recreates a classic enterprise topology:
@@ -420,3 +426,7 @@ docker compose up -d --build
 ```
 
 Happy listening! 🛰️🎧🗄️
+
+## 🌐 GitHub Pages
+
+The [live project page](https://brianlukonsolo.github.io/Learn-Oracle-Database-21c-Lab/) publishes from **`main` → `/docs`**. Its browser companion is static; use the original application instructions for backend, model, database or compiler execution. Edit `docs/index.html` and `docs/site/` to update the site. The project logo and GIF above preview the browser page.
